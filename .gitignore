@@ -1,0 +1,5 @@
+.kube/
+.cache/
+.ssh/
+.vim/
+*.log

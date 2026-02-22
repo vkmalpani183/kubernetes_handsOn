@@ -1,0 +1,8 @@
+Kind: DevOpsBatch
+apiVersion: trainwithshubham.com/v1
+metadata:
+   name: junoon-batch-9
+spec:
+  name: Devops-batch-9
+  duration: 3 months
+  mode: live in video  
